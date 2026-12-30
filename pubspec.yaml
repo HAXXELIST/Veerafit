@@ -1,0 +1,33 @@
+name: veerafit
+description: Veera Fit — Open-source, offline-first Flutter fitness OS with interactive 3D muscle map, 358 exercises across 17 muscles, progressive overload tracker, 1,190 verified Indian foods offline + live Open Food Facts & USDA FDC search, and step/cardio tracking.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  pedometer: ^4.0.2
+  intl: ^0.19.0
+  http: ^1.2.2
+  webview_flutter: ^4.8.0
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/foods.json
+    - assets/data/exercises.json
+    - assets/videos.json
+    - assets/icon-512.png
+    - assets/images/anatomy_front.jpg
+    - assets/images/anatomy_back.jpg
+    - assets/images/app_logo.png

@@ -1,0 +1,281 @@
+[
+  {
+    "exerciseId": "fd_lever_chest",
+    "name": "Lever Chest Press",
+    "youtubeId": "2D9YRYUOxGo",
+    "url": "https://www.youtube.com/watch?v=2D9YRYUOxGo",
+    "primaryMuscles": [
+      "Chest"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Sit tall with back flat against pad and grip handles at mid-chest.",
+      "Press forward smoothly without locking out elbows hard.",
+      "Return slowly for 2 seconds keeping chest tension."
+    ]
+  },
+  {
+    "exerciseId": "fd_smith_bench",
+    "name": "Smith Machine Bench Press",
+    "youtubeId": "zu-_B2zpB7s",
+    "url": "https://www.youtube.com/watch?v=zu-_B2zpB7s",
+    "primaryMuscles": [
+      "Chest"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Set bench under bar so it aligns with mid-chest.",
+      "Unrack smoothly and lower bar under control to chest.",
+      "Drive up strongly squeezing chest and triceps."
+    ]
+  },
+  {
+    "exerciseId": "fd_bb_decline",
+    "name": "Barbell Decline Bench Press",
+    "youtubeId": "jJorFcgT81M",
+    "url": "https://www.youtube.com/watch?v=jJorFcgT81M",
+    "primaryMuscles": [
+      "Chest"
+    ],
+    "secondaryMuscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Secure feet on decline bench, retract shoulder blades.",
+      "Lower barbell smoothly to lower chest line.",
+      "Press straight up keeping wrists neutral."
+    ]
+  },
+  {
+    "exerciseId": "fd_cable_row",
+    "name": "Standing Cable Row",
+    "youtubeId": "4hzEZtlfF00",
+    "url": "https://www.youtube.com/watch?v=4hzEZtlfF00",
+    "primaryMuscles": [
+      "Back",
+      "Mid Back",
+      "Lats"
+    ],
+    "secondaryMuscles": [
+      "Biceps",
+      "Shoulders",
+      "Traps",
+      "Lower Back"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Brace core in athletic stance facing cable anchor.",
+      "Pull handle toward lower ribs squeezing shoulder blades together.",
+      "Extend forward slowly without rounding your back."
+    ]
+  },
+  {
+    "exerciseId": "fd_neutral_ohp",
+    "name": "Seated Neutral-Grip DB Shoulder Press",
+    "youtubeId": "BalUzTox37I",
+    "url": "https://www.youtube.com/watch?v=BalUzTox37I",
+    "primaryMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Triceps",
+      "Traps"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Sit upright with back supported and palms facing each other.",
+      "Press dumbbells overhead in a smooth controlled arc.",
+      "Lower back to shoulder height without swinging."
+    ]
+  },
+  {
+    "exerciseId": "fd_lat_hold",
+    "name": "Dumbbell Lateral Raise Hold",
+    "youtubeId": "hcG4h68dX_0",
+    "url": "https://www.youtube.com/watch?v=hcG4h68dX_0",
+    "primaryMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Traps",
+      "Forearms"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Raise dumbbells out to shoulder height with soft elbow bend.",
+      "Hold steady without shrugging traps up.",
+      "Lower smoothly under full control."
+    ]
+  },
+  {
+    "exerciseId": "fd_incline_lat",
+    "name": "Incline Bench Seated DB Lateral Raise",
+    "youtubeId": "wXknilBjFXY",
+    "url": "https://www.youtube.com/watch?v=wXknilBjFXY",
+    "primaryMuscles": [
+      "Shoulders"
+    ],
+    "secondaryMuscles": [
+      "Traps"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Sit on incline bench so torso stays locked against pad.",
+      "Lift dumbbells laterally to shoulder level leading with elbows.",
+      "Pause 1 second at top and control the descent."
+    ]
+  },
+  {
+    "exerciseId": "fd_stepup_curl",
+    "name": "Dumbbell Step-Up Biceps Curl",
+    "youtubeId": "5z0kQJb_ghs",
+    "url": "https://www.youtube.com/watch?v=5z0kQJb_ghs",
+    "primaryMuscles": [
+      "Biceps",
+      "Quads"
+    ],
+    "secondaryMuscles": [
+      "Forearms",
+      "Glutes",
+      "Calves"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Step firmly onto box/step driving through front heel.",
+      "At the top, curl both dumbbells squeezing biceps hard.",
+      "Lower dumbbells and step down slowly."
+    ]
+  },
+  {
+    "exerciseId": "fd_conc_curl",
+    "name": "Concentration Biceps Curl",
+    "youtubeId": "NaDaPblyqak",
+    "url": "https://www.youtube.com/watch?v=NaDaPblyqak",
+    "primaryMuscles": [
+      "Biceps"
+    ],
+    "secondaryMuscles": [
+      "Forearms"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Sit tall with legs slightly apart and lock elbow position.",
+      "Curl slowly with controlled tempo to peak contraction.",
+      "Lower smoothly until arm reaches full extension."
+    ]
+  },
+  {
+    "exerciseId": "fd_skull_crusher",
+    "name": "Incline Barbell Skull Crusher",
+    "youtubeId": "pGbPpVsw-aw",
+    "url": "https://www.youtube.com/watch?v=pGbPpVsw-aw",
+    "primaryMuscles": [
+      "Triceps"
+    ],
+    "secondaryMuscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Lie on 30–45° incline bench holding bar with shoulder-width grip.",
+      "Bend elbows slowly lowering bar near forehead.",
+      "Extend elbows back up without flaring upper arms."
+    ]
+  },
+  {
+    "exerciseId": "fd_plank_lift",
+    "name": "Forearm Plank with Leg Lift",
+    "youtubeId": "xkXGXtovVPc",
+    "url": "https://www.youtube.com/watch?v=xkXGXtovVPc",
+    "primaryMuscles": [
+      "Abs",
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Glutes",
+      "Hamstrings",
+      "Lower Back",
+      "Shoulders"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Hold straight-line forearm plank bracing abs and glutes.",
+      "Lift one straight leg slightly without arching lower back.",
+      "Alternate legs slowly while breathing steady."
+    ]
+  },
+  {
+    "exerciseId": "fd_plank",
+    "name": "Standard Plank (Gainage)",
+    "youtubeId": "fldSXH9ZCtI",
+    "url": "https://www.youtube.com/watch?v=fldSXH9ZCtI",
+    "primaryMuscles": [
+      "Abs",
+      "Obliques"
+    ],
+    "secondaryMuscles": [
+      "Lower Back",
+      "Shoulders"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Elbows directly beneath shoulders, body rigid from head to heels.",
+      "Squeeze glutes and pull belly button gently inward.",
+      "Hold clean form without hips sagging."
+    ]
+  },
+  {
+    "exerciseId": "fd_rev_plank",
+    "name": "Reverse Plank with Leg Lift",
+    "youtubeId": "mrx8U1aiDlU",
+    "url": "https://www.youtube.com/watch?v=mrx8U1aiDlU",
+    "primaryMuscles": [
+      "Lower Back",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondaryMuscles": [
+      "Abs",
+      "Shoulders",
+      "Calves"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Place hands behind hips, lift torso into straight reverse plank.",
+      "Lift one leg upward under control keeping hips high.",
+      "Alternate sides steadily."
+    ]
+  },
+  {
+    "exerciseId": "fd_stair_up",
+    "name": "Stair Up (Quad Exercise)",
+    "youtubeId": "4JKLOJ6hEyQ",
+    "url": "https://www.youtube.com/watch?v=4JKLOJ6hEyQ",
+    "primaryMuscles": [
+      "Quads",
+      "Glutes"
+    ],
+    "secondaryMuscles": [
+      "Calves",
+      "Hamstrings",
+      "Adductors"
+    ],
+    "source": "Fit'distance (@fit-distance)",
+    "steps": [
+      "Place whole foot firmly on step keeping torso upright.",
+      "Drive through heel to stand tall engaging quads and glutes.",
+      "Step back down slowly under control."
+    ]
+  }
+]
